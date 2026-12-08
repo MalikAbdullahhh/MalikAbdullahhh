@@ -1,13 +1,17 @@
 # Hi, I'm Abdullah Malik 👋
 
-**Remote full-stack + AI developer and product designer** · Lahore, Pakistan (PKT, UTC+5) · building at [Fluxwright](https://www.fluxwright.co)
+**Software engineer, AI engineer and founder of [Fluxwright](https://www.fluxwright.co)** · Lahore, Pakistan · working remotely (PKT, UTC+5)
 
-I design and build web apps, SaaS products and AI agents end to end — from the data model and API to the interface and deployment — for clients in the UK, Saudi Arabia and Pakistan. I like AI features that are measured before they ship: rules enforced in code, not just in the prompt, and an eval for every demo.
+🔗 **LinkedIn:** [linkedin.com/in/abdullahmalik7](https://www.linkedin.com/in/abdullahmalik7/) · 🌐 **Website:** [abdullahmalik.work](https://abdullahmalik.work) · 🏢 **Founder of:** [fluxwright.co](https://www.fluxwright.co) · 💼 **Hire me:** [abdullahmalik.work/hire](https://abdullahmalik.work/hire)
 
-🌐 **Portfolio:** [abdullahmalik.work](https://abdullahmalik.work) · 💼 **Hire me remotely:** [abdullahmalik.work/hire](https://abdullahmalik.work/hire) · 🏢 **Studio:** [fluxwright.co](https://www.fluxwright.co)
+I founded **Fluxwright**, a digital studio for AI agents, workflow automation, web apps and product design, and I build its products end to end — from the data model and API to the interface and deployment — for clients in the UK, Saudi Arabia and Pakistan. I like AI features that are measured before they ship: rules enforced in code, not just in the prompt, and an eval for every demo.
+
+**Products I built at Fluxwright:** [Counterwise POS](https://counterwisepos.fluxwright.co) (offline-first POS with an AI assistant) · [Crazy Builds](https://crazy-builds.fluxwright.co) (website template marketplace) · [Facial Emotion Recognition](https://facial-emotion-recognition.fluxwright.co) (model trained on AffectNet, running in the browser) · [Clip Me Money](https://clipmemoney.fluxwright.co) (local-AI clipping for streamers)
+
+📄 [Biography](https://abdullahmalik.work/about) · [Résumé](https://abdullahmalik.work/resume)
 
 ## 🌐 Socials:
-[![Portfolio](https://img.shields.io/badge/Portfolio-abdullahmalik.work-ff4f1f)](https://abdullahmalik.work) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/malikisbusy) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullahmalik7/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:malikabdullah0120@gmail.com)
+[![LinkedIn — abdullahmalik7](https://img.shields.io/badge/LinkedIn-abdullahmalik7-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullahmalik7/) [![Portfolio](https://img.shields.io/badge/Portfolio-abdullahmalik.work-ff4f1f)](https://abdullahmalik.work) [![Fluxwright](https://img.shields.io/badge/Founder-Fluxwright-c2643a)](https://www.fluxwright.co) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/malikisbusy) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:malikabdullah0120@gmail.com)
 
 ## 🧪 AI labs — live demos, source and evals
 
@@ -33,7 +37,7 @@ More case studies — SaaS platforms, marketplaces, a local-AI desktop app and c
 
 ## 🤝 Work with me
 
-Available for selected remote projects — SaaS MVPs, dashboards, AI agents and AI features, full-stack builds and product design. Fixed milestones, live staging previews, full code ownership. Start at [abdullahmalik.work/contact](https://abdullahmalik.work/contact).
+Available for selected remote projects as a software engineer, AI engineer, full-stack or frontend developer, machine-learning engineer or product designer — SaaS MVPs, dashboards, AI agents and AI features. Fixed milestones, live staging previews, full code ownership. Start at [abdullahmalik.work/contact](https://abdullahmalik.work/contact).
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=MalikAbdullahhh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
